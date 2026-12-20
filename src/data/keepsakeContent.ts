@@ -1,11 +1,11 @@
 export const MEDIA_ASSETS = {
-  backgroundSong: '/assets/aistudio/elysianlyricsss_-_7584950093523062034_8695c66e.mp4',
-  childhoodPhoto: '/assets/aistudio/179459974_147782227296966_3632465041429827485_n_5f200ab7.jpg',
+  backgroundSong: './assets/aistudio/elysianlyricsss_-_7584950093523062034_8695c66e.mp4',
+  childhoodPhoto: './assets/aistudio/179459974_147782227296966_3632465041429827485_n_5f200ab7.jpg',
   videoSilentBattles:
-    '/assets/aistudio/Sending_virtual_hugs_to_everyone_fighting_their_silent_battles._You_re_not_alone._cc034475.mp4',
-  videoYoullBeOkay: '/assets/aistudio/you_ll_be_okay_1d3a1e71.mp4',
-  videoLetItOut: '/assets/aistudio/Let_it_out_and_move_forward_6161077c.mp4',
-  videoCuteThoughts: '/assets/aistudio/I_think_it_s_cute_thoughts_b38912d8.mp4',
+    './assets/aistudio/Sending_virtual_hugs_to_everyone_fighting_their_silent_battles._You_re_not_alone._cc034475.mp4',
+  videoYoullBeOkay: './assets/aistudio/you_ll_be_okay_1d3a1e71.mp4',
+  videoLetItOut: './assets/aistudio/Let_it_out_and_move_forward_6161077c.mp4',
+  videoCuteThoughts: './assets/aistudio/I_think_it_s_cute_thoughts_b38912d8.mp4',
 } as const;
 
 export const OPENING_CONTENT = {
