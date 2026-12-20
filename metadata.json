@@ -1,0 +1,6 @@
+{
+  "name": "A little something for you, Ireneo!",
+  "description": "A heartfelt Christmas and New Year 2027 digital keepsake made by Emelyn for Ireneo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
