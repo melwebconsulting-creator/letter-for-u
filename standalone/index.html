@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A little something for you, Ireneo!</title>
+    <meta name="description" content="A heartfelt Christmas and New Year 2027 digital keepsake made by Emelyn for Ireneo." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Background song: Look After You — The Fray -->
+    <video
+      id="bg-song"
+      src="./assets/aistudio/elysianlyricsss_-_7584950093523062034_8695c66e.mp4"
+      loop
+      playsinline
+      preload="auto"
+      aria-hidden="true"
+      class="sr-only-video"
+    ></video>
+
+    <!-- Ambient Stars & Falling Snow -->
+    <canvas id="ambient-sky" aria-hidden="true"></canvas>
+
+    <!-- Sticky Header (no Edit Mode) -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#top" class="brand">A little something for you, Ireneo!</a>
+        <nav aria-label="Sections" class="header-nav">
+          <a href="#top">Ireneo</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#surprises">Surprises</a>
+          <a href="#new-year">New Year 2027</a>
+        </nav>
+        <a href="#envelope" class="header-mobile-link">Open Letter</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1. OPENING SCREEN -->
+      <section id="top" class="hero-section">
+        <!-- Fairy String Lights -->
+        <div class="string-lights" aria-hidden="true">
+          <svg viewBox="0 0 1000 70" preserveAspectRatio="none">
+            <path d="M0 16 Q250 48 500 22 Q750 48 1000 14" fill="none" stroke="rgba(227,192,114,0.22)" stroke-width="1.2" />
+          </svg>
+          <span class="bulb gold" style="left:4%;top:24%;animation-delay:0s"></span>
+          <span class="bulb amber" style="left:11%;top:31%;animation-delay:0.5s"></span>
+          <span class="bulb gold" style="left:18%;top:36%;animation-delay:1s"></span>
+          <span class="bulb rose" style="left:25%;top:38%;animation-delay:0.3s"></span>
+          <span class="bulb gold" style="left:32%;top:36%;animation-delay:1.4s"></span>
+          <span class="bulb amber" style="left:39%;top:31%;animation-delay:0.8s"></span>
+          <span class="bulb gold" style="left:46%;top:27%;animation-delay:0.2s"></span>
+          <span class="bulb rose" style="left:54%;top:27%;animation-delay:1.2s"></span>
+          <span class="bulb gold" style="left:61%;top:32%;animation-delay:0.4s"></span>
+          <span class="bulb amber" style="left:68%;top:37%;animation-delay:1.6s"></span>
+          <span class="bulb rose" style="left:75%;top:38%;animation-delay:0.9s"></span>
+          <span class="bulb gold" style="left:82%;top:34%;animation-delay:0.4s"></span>
+          <span class="bulb amber" style="left:89%;top:28%;animation-delay:1.1s"></span>
+          <span class="bulb gold" style="left:96%;top:22%;animation-delay:0.6s"></span>
+        </div>
+
+        <!-- Crescent Moon -->
+        <div class="hero-moon" aria-hidden="true">
+          <svg viewBox="0 0 180 180">
+            <defs>
+              <radialGradient id="moonHalo" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f9ebc5" stop-opacity="0.28" />
+                <stop offset="55%" stop-color="#e3c072" stop-opacity="0.08" />
+                <stop offset="100%" stop-color="#e3c072" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <circle cx="90" cy="90" r="82" fill="url(#moonHalo)" />
+            <path d="M112 36 A54 54 0 1 0 112 144 A42 42 0 1 1 112 36 Z" fill="#f4e2b2" />
+            <circle cx="128" cy="68" r="2.6" fill="#fcfaf5" opacity="0.9" />
+            <circle cx="140" cy="112" r="1.8" fill="#f9ebc5" opacity="0.75" />
+          </svg>
+        </div>
+
+        <div class="hero-content">
+          <p class="hero-kicker">To My Greatest Friend!</p>
+          <h1 class="hero-title">Merry Christmas, Ren! And an early Happy New Year!</h1>
+
+          <div class="hero-message">
+            <p>Since you've made a website for me, why not make one for you too? HAHAHA.</p>
+            <p>I know life has been so draining lately, and grabe ka strong nimo, Ireneo! But I just wanted to let you know and remind you that you don't always have to be strong. Okay ra jud kaayo nga maka-feel tag kakapoy. Sometimes, we just need to take a break and accept that there will be days when things don't go as planned.</p>
+            <p>Ayaw kalimot ug amping sa imong kaugalingon, ha? I hope you give yourself the same kindness and understanding that you give to other people. You deserve to rest, to be happy, and to experience good things, too.</p>
+            <p>I know what you've been going through, and thank you for sharing those things with me and for trusting me. I hope this little website reminds you that someone appreciates you and is wishing you nothing but good things.</p>
+            <p>So, this Christmas, I hope you find little reasons to smile, moments of peace, and people who make life a little lighter.</p>
+            <p class="hero-closing">Merry Christmas, Ren! And advance Happy New Year! Amping kanunay!</p>
+          </div>
+
+          <div class="hero-actions">
+            <button type="button" id="begin-btn" class="btn-gold">Take your time to read it. ✦</button>
+            <button type="button" id="hero-music-btn" class="btn-outline">♪ Play Look After You</button>
+          </div>
+        </div>
+
+        <!-- Snowy Pine Valley Silhouette -->
+        <div class="hero-valley" aria-hidden="true">
+          <svg viewBox="0 0 1440 220" preserveAspectRatio="xMidYMax slice">
+            <path d="M0 150 Q210 86 430 142 Q690 82 940 144 Q1200 88 1440 138 L1440 220 L0 220 Z" fill="#182a42" opacity="0.55" />
+            <g opacity="0.9">
+              <path d="M842 142 L849 114 L856 142 Z" fill="#13222b" />
+              <rect x="836" y="142" width="26" height="22" fill="#0f1d24" />
+              <rect x="846" y="148" width="6" height="10" rx="2" fill="#f6cf84" />
+              <rect x="810" y="150" width="18" height="14" fill="#0d1a20" />
+              <rect x="815" y="154" width="4" height="4" fill="#f6cf84" />
+              <rect x="874" y="148" width="20" height="16" fill="#0d1a20" />
+              <rect x="880" y="153" width="4" height="4" fill="#f6cf84" />
+            </g>
+            <path d="M0 176 Q320 124 690 172 Q1050 128 1440 168 L1440 220 L0 220 Z" fill="#0a2024" />
+            <g fill="#071717">
+              <polygon points="48,192 72,108 96,192" />
+              <polygon points="88,198 116,90 144,198" />
+              <polygon points="184,204 210,98 236,204" />
+              <polygon points="1162,204 1188,100 1214,204" />
+              <polygon points="1220,200 1252,84 1284,200" />
+              <polygon points="1334,204 1364,96 1394,204" />
+            </g>
+            <g fill="#f6d591" opacity="0.75">
+              <circle cx="116" cy="134" r="1.8" />
+              <circle cx="210" cy="138" r="1.7" />
+              <circle cx="1252" cy="128" r="1.8" />
+              <circle cx="1364" cy="138" r="1.7" />
+            </g>
+            <path d="M0 198 Q360 174 720 194 Q1080 174 1440 198 L1440 220 L0 220 Z" fill="#041412" />
+          </svg>
+        </div>
+      </section>
+
+      <!-- 2. CHRISTMAS ENVELOPE -->
+      <section id="envelope" class="envelope-section">
+        <div class="container-md">
+          <h2 class="section-heading center">A little note from me to you!</h2>
+
+          <div id="envelope-closed" class="envelope-wrap">
+            <div class="envelope-card">
+              <div id="envelope-flap" class="envelope-flap" aria-hidden="true">
+                <svg viewBox="0 0 520 180" preserveAspectRatio="none">
+                  <polygon points="0,0 520,0 260,170" fill="#e8dac0" />
+                  <polyline points="0,0 260,170 520,0" fill="none" stroke="#cdb894" stroke-width="1.2" />
+                </svg>
+              </div>
+              <div class="seal-row">
+                <button type="button" id="wax-seal-btn" class="wax-seal" aria-label="Click the wax seal to open your letter">
+                  <span class="wax-seal-inner">
+                    <svg viewBox="0 0 60 60">
+                      <path d="M30 8 L35 25 L52 30 L35 35 L30 52 L25 35 L8 30 L25 25 Z" fill="#e7c77d" />
+                      <circle cx="30" cy="30" r="3.5" fill="#7f1c25" />
+                    </svg>
+                  </span>
+                </button>
+              </div>
+              <div class="envelope-ornament" aria-hidden="true">• ☾ •</div>
+              <div class="envelope-body">
+                <p class="envelope-recipient">To Ireneo Troyo</p>
+                <p class="envelope-hint">i-open ren kay makuratan ka HAHAHAHAHAAHA char.</p>
+              </div>
+            </div>
+            <p class="envelope-instruction">Click the wax seal to open your letter.</p>
+          </div>
+
+          <div id="envelope-open" class="letter-wrap hidden">
+            <article class="letter-paper paper-texture">
+              <div class="letter-top">
+                <div class="letter-badge-row">
+                  <span class="letter-crest" aria-hidden="true">✦</span>
+                  <span class="script-recipient">To Ireneo Troyo</span>
+                </div>
+                <time class="letter-date">December 20, 2026</time>
+              </div>
+              <h3 class="letter-heading">Basaha Ni Kay Libre Ra Ni</h3>
+              <div class="letter-body">
+                <p class="letter-salutation">Dear Ireneo,</p>
+                <p>As Christmas approaches, I wanted to make something a little different for you. Instead of sending an ordinary greeting, I wanted to create something that you could open and remember.</p>
+                <p>Aha man ko magsugod? haha bitaw.</p>
+                <p>Funny how life works, no? HAHAHA. We've known each other since Grade 10, and if you still remember, naa koy crush nimo ato nga time. And the funny thing is, kabalo jud ka ana! 😭</p>
+                <p>Then after Grade 10, you told me nga makakita ra kog lain nga crush, and eventually, we lost contact. Four years have passed, and honestly, I thought that was just how things would stay.</p>
+                <p>But who would've thought nga ikaw pa diay ang unang mo-chat balik? HAHAHA. I still remember how surprised I was when you contacted me during my second year in college. I really wasn't expecting that at all!</p>
+                <p>I'm also thankful that I finally got to hear your side of the story and understand what really happened back then and why you left. It was something I never expected we'd get to talk about again after all those years.</p>
+                <p>It's funny how someone from your past can suddenly find their way back into your life. A lot of things have changed since Grade 10, but I'm glad we got the chance to reconnect and get to know each other again.</p>
+                <p>And you know what's funny? It's been around four years since we last saw each other, and until now, wala pa gihapon ta nagkita balik! HAHAHA. Hopefully, we finally get to find time to meet soon!</p>
+                <div class="letter-signoff">
+                  <p class="closing-line">I hate you, but not hating you!</p>
+                  <p class="signature">Emelyn</p>
+                </div>
+              </div>
+              <div class="letter-footer">
+                <button type="button" id="fold-letter-btn" class="btn-fold">↺ Fold Envelope</button>
+              </div>
+            </article>
+            <p class="additional-instruction">Could you please scroll slowly as I have a few little surprises tucked inside.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. TAPED POLAROID GALLERY -->
+      <section id="gallery" class="gallery-section">
+        <div class="container-lg">
+          <div class="gallery-header">
+            <h2 class="section-heading">Take time to watch each video.</h2>
+            <p class="gallery-subtitle">
+              A collection of words to remind you that brighter days are coming. Bisan usahay lisod ang tanan, ayaw kawad-i ug paglaom. You've made it through so many days you thought you couldn't handle. So, keep going, Ren. Proud kaayo jud ko nimo!
+            </p>
+          </div>
+
+          <div class="polaroid-row-3">
+            <button type="button" class="polaroid" style="--tilt:-2.6deg" data-media-type="video" data-src="./assets/aistudio/I_think_it_s_cute_thoughts_b38912d8.mp4" data-caption="You deserve a kind world" data-sub="I hope the world admires you as much as I do, so you'll see that every piece of you is worth loving.">
+              <span class="masking-tape" aria-hidden="true"></span>
+              <span class="sticker moon" aria-hidden="true">☾</span>
+              <span class="polaroid-frame">
+                <video src="./assets/aistudio/I_think_it_s_cute_thoughts_b38912d8.mp4" muted playsinline preload="metadata"></video>
+                <span class="play-overlay"><span>▶</span></span>
+              </span>
+              <span class="polaroid-caption">You deserve a kind world</span>
+            </button>
+
+            <button type="button" class="polaroid" style="--tilt:1.6deg" data-media-type="photo" data-src="./assets/aistudio/179459974_147782227296966_3632465041429827485_n_5f200ab7.jpg" data-caption="To little Ireneo, look how far you've come! Amping always!" data-sub="That cute dimple and warm smile — still the same kind soul today.">
+              <span class="masking-tape" aria-hidden="true"></span>
+              <span class="sticker star" aria-hidden="true">✦</span>
+              <span class="polaroid-frame">
+                <img src="./assets/aistudio/179459974_147782227296966_3632465041429827485_n_5f200ab7.jpg" alt="Childhood photo of little Ireneo smiling with a dimple" />
+              </span>
+              <span class="polaroid-caption">To little Ireneo, look how far you've come! Amping always!</span>
+            </button>
+
+            <button type="button" class="polaroid" style="--tilt:-1.8deg" data-media-type="video" data-src="./assets/aistudio/Let_it_out_and_move_forward_6161077c.mp4" data-caption="don't hide your pain" data-sub="It's okay to cry when you don't know how to handle things right now. Tomorrow is another day.">
+              <span class="masking-tape" aria-hidden="true"></span>
+              <span class="sticker moon" aria-hidden="true">☾</span>
+              <span class="polaroid-frame">
+                <video src="./assets/aistudio/Let_it_out_and_move_forward_6161077c.mp4" muted playsinline preload="metadata"></video>
+                <span class="play-overlay"><span>▶</span></span>
+              </span>
+              <span class="polaroid-caption">don't hide your pain</span>
+            </button>
+          </div>
+
+          <div class="polaroid-row-2">
+            <button type="button" class="polaroid" style="--tilt:2.2deg" data-media-type="video" data-src="./assets/aistudio/you_ll_be_okay_1d3a1e71.mp4" data-caption="you'll be okay, just pray and pray" data-sub="You're strong, you know that right? You're going to get through this. Here's a hug <3">
+              <span class="masking-tape" aria-hidden="true"></span>
+              <span class="sticker moon" aria-hidden="true">☾</span>
+              <span class="polaroid-frame">
+                <video src="./assets/aistudio/you_ll_be_okay_1d3a1e71.mp4" muted playsinline preload="metadata"></video>
+                <span class="play-overlay"><span>▶</span></span>
+              </span>
+              <span class="polaroid-caption">you'll be okay, just pray and pray</span>
+            </button>
+
+            <button type="button" class="polaroid" style="--tilt:-1.9deg" data-media-type="video" data-src="./assets/aistudio/Sending_virtual_hugs_to_everyone_fighting_their_silent_battles._You_re_not_alone._cc034475.mp4" data-caption="Sending virtual hugs to you!" data-sub="You're not alone in your silent battles. Proud of you for surviving every single day.">
+              <span class="masking-tape" aria-hidden="true"></span>
+              <span class="sticker moon" aria-hidden="true">☾</span>
+              <span class="polaroid-frame">
+                <video src="./assets/aistudio/Sending_virtual_hugs_to_everyone_fighting_their_silent_battles._You_re_not_alone._cc034475.mp4" muted playsinline preload="metadata"></video>
+                <span class="play-overlay"><span>▶</span></span>
+              </span>
+              <span class="polaroid-caption">Sending virtual hugs to you!</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. CHRISTMAS SURPRISES (SINGLE TREE + BIG VELVET GIFT BOX + HEARTS & BALLOONS) -->
+      <section id="surprises" class="surprises-section">
+        <div class="container-lg">
+          <div class="center-header">
+            <h2 class="section-heading">A little surprise for you, Ren. Hope you will like it.</h2>
+            <p class="gallery-subtitle">
+              Could you please click the glowing ornaments on the tree, unwrap the velvet gift box, and tap the twinkling stars for hidden notes.
+            </p>
+            <p id="surprise-counter" class="surprise-counter">0 of 10 surprises discovered</p>
+          </div>
+
+          <div class="surprises-grid">
+            <div class="tree-stage" id="tree-stage">
+              <canvas id="burst-canvas" aria-hidden="true"></canvas>
+              <div id="emotion-layer" class="emotion-layer" aria-hidden="true"></div>
+
+              <svg viewBox="0 0 540 490" class="tree-svg" role="group" aria-label="Interactive Christmas tree and big velvet gift box">
+                <defs>
+                  <radialGradient id="treeAura" cx="35%" cy="44%" r="48%">
+                    <stop offset="0%" stop-color="#e3c072" stop-opacity="0.22" />
+                    <stop offset="65%" stop-color="#1a3c30" stop-opacity="0.14" />
+                    <stop offset="100%" stop-color="#060b14" stop-opacity="0" />
+                  </radialGradient>
+                  <linearGradient id="pineTop" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#2f6954" />
+                    <stop offset="100%" stop-color="#193d31" />
+                  </linearGradient>
+                  <linearGradient id="pineMid" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#245342" />
+                    <stop offset="100%" stop-color="#133126" />
+                  </linearGradient>
+                  <linearGradient id="pineBase" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#1d4637" />
+                    <stop offset="100%" stop-color="#0d231c" />
+                  </linearGradient>
+                  <linearGradient id="velvetBig" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#b12d39" />
+                    <stop offset="55%" stop-color="#7f1c25" />
+                    <stop offset="100%" stop-color="#521016" />
+                  </linearGradient>
+                </defs>
+
+                <circle cx="186" cy="220" r="200" fill="url(#treeAura)" />
+                <ellipse cx="270" cy="442" rx="242" ry="26" fill="rgba(230,236,245,0.16)" />
+
+                <rect x="168" y="392" width="36" height="46" rx="4" fill="#4f3524" />
+                <path d="M186 188 L56 396 Q186 420 316 396 Z" fill="url(#pineBase)" stroke="#0f251d" stroke-width="1.2" />
+                <path d="M186 130 L80 302 Q186 324 292 302 Z" fill="url(#pineMid)" stroke="#143227" stroke-width="1.2" />
+                <path d="M186 82 L106 218 Q186 238 266 218 Z" fill="url(#pineTop)" stroke="#1a4032" stroke-width="1.2" />
+
+                <path d="M130 186 Q186 218 242 184" fill="none" stroke="#e3c072" stroke-width="1.8" stroke-opacity="0.65" />
+                <path d="M104 276 Q186 318 270 274" fill="none" stroke="#e3c072" stroke-width="2" stroke-opacity="0.65" />
+                <path d="M76 366 Q186 408 296 364" fill="none" stroke="#e3c072" stroke-width="2.1" stroke-opacity="0.62" />
+
+                <!-- 3 Twinkling Stars -->
+                <g class="svg-btn" data-surprise-id="star-1" tabindex="0" role="button" aria-label="Kindness star">
+                  <path d="M62 82 L68 101 L88 108 L68 115 L62 134 L56 115 L36 108 L56 101 Z" fill="#f2dda8" class="star-twinkle" />
+                  <text x="62" y="150" text-anchor="middle" fill="#f2dda8" font-size="11.5" font-weight="600">Kindness</text>
+                </g>
+
+                <g class="svg-btn" data-surprise-id="star-2" tabindex="0" role="button" aria-label="Proud tree topper star">
+                  <circle cx="186" cy="58" r="36" fill="#e3c072" fill-opacity="0.18" />
+                  <path d="M186 18 L196 45 L226 58 L196 71 L186 98 L176 71 L146 58 L176 45 Z" fill="#f2dda8" stroke="#c9a050" />
+                  <text x="186" y="62" text-anchor="middle" fill="#241b09" font-size="10.2" font-weight="700">Proud</text>
+                </g>
+
+                <g class="svg-btn" data-surprise-id="star-3" tabindex="0" role="button" aria-label="Always star">
+                  <path d="M386 80 L392 100 L414 108 L392 116 L386 136 L380 116 L358 108 L380 100 Z" fill="#f2dda8" class="star-twinkle" />
+                  <text x="386" y="152" text-anchor="middle" fill="#f2dda8" font-size="11.5" font-weight="600">Always</text>
+                </g>
+
+                <!-- 6 Labeled Ornaments -->
+                <g class="svg-btn ornament-sway" style="transform-origin:185px 132px" data-surprise-id="ornament-1" tabindex="0" role="button" aria-label="Rest ornament">
+                  <line x1="185" y1="128" x2="185" y2="140" stroke="#e3c072" stroke-width="1.3" />
+                  <circle cx="185" cy="162" r="22.5" fill="#d8ad56" stroke="#8f6820" stroke-width="1.3" />
+                  <text x="185" y="165.5" text-anchor="middle" fill="#1e1608" font-size="10" font-weight="700">Rest</text>
+                </g>
+                <g class="svg-btn ornament-sway" style="transform-origin:138px 208px;animation-delay:0.4s" data-surprise-id="ornament-2" tabindex="0" role="button" aria-label="Grade 10 ornament">
+                  <line x1="138" y1="204" x2="138" y2="216" stroke="#e3c072" stroke-width="1.3" />
+                  <circle cx="138" cy="238" r="22.5" fill="#9f2833" stroke="#581016" stroke-width="1.3" />
+                  <text x="138" y="241.5" text-anchor="middle" fill="#fcfaf5" font-size="9.8" font-weight="700">Gr. 10</text>
+                </g>
+                <g class="svg-btn ornament-sway" style="transform-origin:232px 214px;animation-delay:0.9s" data-surprise-id="ornament-3" tabindex="0" role="button" aria-label="Return ornament">
+                  <line x1="232" y1="210" x2="232" y2="222" stroke="#e3c072" stroke-width="1.3" />
+                  <circle cx="232" cy="244" r="22.5" fill="#ece4d5" stroke="#a19580" stroke-width="1.3" />
+                  <text x="232" y="247.5" text-anchor="middle" fill="#241e18" font-size="9.6" font-weight="700">Return</text>
+                </g>
+                <g class="svg-btn ornament-sway" style="transform-origin:108px 302px;animation-delay:0.3s" data-surprise-id="ornament-4" tabindex="0" role="button" aria-label="Story ornament">
+                  <line x1="108" y1="298" x2="108" y2="310" stroke="#e3c072" stroke-width="1.3" />
+                  <circle cx="108" cy="332" r="22.5" fill="#24634e" stroke="#113428" stroke-width="1.3" />
+                  <text x="108" y="335.5" text-anchor="middle" fill="#fcfaf5" font-size="9.8" font-weight="700">Story</text>
+                </g>
+                <g class="svg-btn ornament-sway" style="transform-origin:186px 308px;animation-delay:1.1s" data-surprise-id="ornament-5" tabindex="0" role="button" aria-label="Dimple ornament">
+                  <line x1="186" y1="304" x2="186" y2="316" stroke="#e3c072" stroke-width="1.3" />
+                  <circle cx="186" cy="338" r="22.5" fill="#d8ad56" stroke="#8f6820" stroke-width="1.3" />
+                  <text x="186" y="341.5" text-anchor="middle" fill="#1e1608" font-size="9.6" font-weight="700">Dimple</text>
+                </g>
+                <g class="svg-btn ornament-sway" style="transform-origin:264px 306px;animation-delay:0.6s" data-surprise-id="ornament-6" tabindex="0" role="button" aria-label="4 Years ornament">
+                  <line x1="264" y1="302" x2="264" y2="314" stroke="#e3c072" stroke-width="1.3" />
+                  <circle cx="264" cy="336" r="22.5" fill="#9f2833" stroke="#581016" stroke-width="1.3" />
+                  <text x="264" y="339.5" text-anchor="middle" fill="#fcfaf5" font-size="9.6" font-weight="700">4 Years</text>
+                </g>
+
+                <!-- BIG Velvet Gift Box Next to the Tree -->
+                <g id="gift-box-btn" class="svg-btn" data-surprise-id="velvet-gift" tabindex="0" role="button" aria-label="Big velvet gift box next to the tree">
+                  <ellipse cx="412" cy="436" rx="76" ry="12" fill="rgba(0,0,0,0.45)" />
+                  <rect x="336" y="314" width="152" height="120" rx="7" fill="url(#velvetBig)" stroke="#e3c072" stroke-width="2" />
+                  <rect x="401" y="314" width="22" height="120" fill="#e3c072" />
+                  <rect x="336" y="366" width="152" height="18" fill="#e3c072" fill-opacity="0.9" />
+                  <rect x="362" y="357" width="100" height="36" rx="6" fill="#f8f1e4" stroke="#b98e3b" stroke-width="1.5" />
+                  <text id="gift-tag-text" x="412" y="380" text-anchor="middle" fill="#5c131a" font-size="14" font-weight="700">Open Me</text>
+                  <g id="gift-lid" class="gift-lid">
+                    <rect x="324" y="286" width="176" height="32" rx="6" fill="#a82c37" stroke="#e3c072" stroke-width="2" />
+                    <rect x="401" y="286" width="22" height="32" fill="#e3c072" />
+                    <path d="M412 286 C378 242 350 264 382 286 Z" fill="#e8c373" stroke="#9f7932" stroke-width="1.4" />
+                    <path d="M412 286 C446 242 474 264 442 286 Z" fill="#e8c373" stroke="#9f7932" stroke-width="1.4" />
+                    <circle cx="412" cy="285" r="10" fill="#f5de9c" stroke="#9f7932" stroke-width="1.2" />
+                  </g>
+                  <text id="gift-bottom-label" x="412" y="468" text-anchor="middle" fill="#f2dda8" font-size="12" font-weight="600" letter-spacing="0.06em">BIG GIFT BOX</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="note-column">
+              <div id="note-card" class="note-placeholder">
+                <p class="note-placeholder-heart" aria-hidden="true">♥</p>
+                <p class="note-placeholder-title">Tap any ornament, the big velvet gift box, or a twinkling star.</p>
+                <p class="note-placeholder-sub">Each one opens a heartfelt note written just for you, complete with floating hearts, balloons, and sparkles.</p>
+                <button type="button" id="open-first-btn" class="btn-gold">Open first surprise →</button>
+              </div>
+              <div id="surprise-grid" class="surprise-grid"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. NEW YEAR 2027 -->
+      <section id="new-year" class="new-year-section">
+        <div class="container-md center">
+          <p class="ny-kicker">A LITTLE NOTE BEFORE THE NEW YEAR</p>
+          <h2 class="ny-transition">Before the Year Ends...</h2>
+          <div class="ny-divider"></div>
+          <div class="ny-card">
+            <p class="ny-letter-heading">Until the Stars Align Again</p>
+            <h3 class="ny-main-heading">Merry Christmas &amp; Happy New Year 2027!</h3>
+            <p class="ny-message">
+              Thank you for being part of my year. I hope life gives you countless reasons to smile. Always take care of yourself, and may beautiful things find their way to you.
+            </p>
+            <p class="ny-sig-intro">With love and warm wishes,</p>
+            <p class="ny-signature">Emelyn</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. FINAL FIREWORKS SCREEN -->
+      <section id="finale" class="finale-section">
+        <canvas id="fireworks-canvas" aria-hidden="true"></canvas>
+        <div class="finale-content">
+          <div class="finale-buttons">
+            <button type="button" id="launch-fireworks-btn" class="btn-gold">✦ Launch Fireworks</button>
+            <button type="button" id="shooting-star-btn" class="btn-outline-gold">★ Send a Shooting Star</button>
+          </div>
+          <p class="finale-tip">Tip: Click anywhere in the midnight sky to launch a firework.</p>
+          <div class="ny-divider"></div>
+          <h2 class="finale-title">A little something for you, Ireneo!</h2>
+          <button type="button" id="replay-btn" class="btn-replay">↑ Replay from Top</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Floating Bottom-Right Music Pill -->
+    <div class="music-pill" role="region" aria-label="Music player">
+      <button type="button" id="pill-play-btn" class="pill-play" aria-label="Play Look After You">▶</button>
+      <span class="pill-title">Look After You</span>
+      <input type="range" id="pill-volume" class="music-slider" min="0" max="1" step="0.02" value="0.55" aria-label="Music volume" />
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+      <div class="lightbox-card">
+        <div class="lightbox-head">
+          <p id="lightbox-caption" class="lightbox-caption"></p>
+          <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close viewer">×</button>
+        </div>
+        <div id="lightbox-body" class="lightbox-body"></div>
+        <p id="lightbox-sub" class="lightbox-sub"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
